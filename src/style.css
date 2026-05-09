@@ -1,0 +1,106 @@
+:root {
+  --sans: system-ui, "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+  --text: #374151;
+  --bg: #ffffff;
+  --marker-color: #c4c4c4;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--sans);
+  color: var(--text);
+  background: var(--bg);
+}
+
+#app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+/* ── Source reveal: block markers (#, >, ```) ─────────── */
+.sr-marker {
+  color: var(--marker-color);
+  font-family: var(--mono);
+  font-weight: 400;
+  font-size: 1rem;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* ── Source reveal: inline mark delimiters ─────────────── */
+.sr-delim {
+  color: var(--marker-color);
+  font-weight: 400;
+  font-style: normal;
+  text-decoration: none;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* ── Source reveal: reset block styling ────────────────── */
+.sr-block h1,
+.sr-block h2,
+.sr-block h3,
+.sr-block h4,
+.sr-block h5,
+.sr-block h6 {
+  font-size: 1rem;
+  font-weight: 400;
+  font-family: var(--mono);
+  line-height: 1.7;
+  margin: 0;
+  display: inline;
+}
+
+.sr-block blockquote {
+  border-left: none;
+  padding-left: 0;
+  margin: 0;
+  font-style: normal;
+}
+
+.sr-block pre {
+  font-size: 1rem;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+}
+
+/* ── Source reveal: reset inline mark styling ──────────── */
+.sr-inline[data-mark="strong"],
+.sr-inline[data-mark="strong"] * {
+  font-weight: 400 !important;
+}
+
+.sr-inline[data-mark="em"],
+.sr-inline[data-mark="em"] * {
+  font-style: normal !important;
+}
+
+.sr-inline[data-mark="code"],
+.sr-inline[data-mark="code"] * {
+  font-family: var(--mono);
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+  color: var(--text);
+}
+
+.sr-inline[data-mark="link"],
+.sr-inline[data-mark="link"] * {
+  color: var(--text) !important;
+  text-decoration: none !important;
+  cursor: text;
+}
+
+.sr-inline[data-mark="strikethrough"],
+.sr-inline[data-mark="strikethrough"] * {
+  text-decoration: none !important;
+}
